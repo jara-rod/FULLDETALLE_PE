@@ -1,0 +1,29 @@
+
+# Archivos compilados
+build/
+target/
+bin/
+*.class
+*.war
+
+# Archivos temporales de Eclipse
+.metadata/
+.recommenders/
+*.launch
+
+# Configuraciones privadas
+.env
+.env.*
+!.env.example
+database.properties
+config.local.properties
+
+# Registros de errores
+*.log
+hs_err_pid*
+replay_pid*
+
+# Archivos del sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
