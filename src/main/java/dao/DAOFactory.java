@@ -4,6 +4,7 @@ import interfaces.UsuarioDAO;
 import interfaces.DashboardDAO;
 import interfaces.ProductoDAO;
 import interfaces.ClienteDAO;
+import interfaces.InsumoDAO;
 
 public abstract class DAOFactory {
 
@@ -16,6 +17,8 @@ public abstract class DAOFactory {
 	public abstract ProductoDAO getProductoDAO();
 
 	public abstract ClienteDAO getClienteDAO();
+
+	public abstract InsumoDAO getInsumoDAO();
 
 	public static DAOFactory getDAOFactory(int tipo) {
 		switch (tipo) {
