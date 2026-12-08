@@ -1,0 +1,57 @@
+/* FULLDETALLE.PE - Estilos reutilizables de mantenimiento */
+.btn-marca {
+	background: #713d50;
+	color: white;
+	border: 1px solid #713d50;
+}
+
+.btn-marca:hover, .btn-marca:focus {
+	background: #382b38;
+	color: white;
+}
+
+.catalogo-layout {
+	display: grid;
+	grid-template-columns: minmax(270px, 1fr) minmax(0, 2fr);
+	gap: 20px;
+	align-items: start;
+}
+
+.mantenimiento-panel .panel-titulo {
+	padding-bottom: 13px;
+	border-bottom: 1px solid var(--color-borde);
+	color: var(--color-principal);
+	font-weight: 700;
+}
+
+.catalogo-layout label {
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.catalogo-layout .form-control, .catalogo-layout .form-select {
+	font-size: 14px;
+	border-color: var(--color-borde);
+	border-radius: 8px;
+	min-height: 40px;
+}
+
+.catalogo-layout .form-control:focus, .catalogo-layout .form-select:focus
+	{
+	border-color: var(--color-secundario);
+	box-shadow: 0 0 0 3px rgba(113, 61, 80, .12);
+}
+
+.catalogo-layout .btn {
+	border-radius: 8px;
+}
+
+.catalogo-layout .tabla-dashboard tbody tr:hover td {
+	background: #faf5f7;
+}
+
+@media ( max-width : 1400px) {
+	.catalogo-layout {
+		grid-template-columns: 1fr;
+	}
+}	

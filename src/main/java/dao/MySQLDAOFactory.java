@@ -1,26 +1,27 @@
-
 package dao;
 
 import interfaces.UsuarioDAO;
 import interfaces.DashboardDAO;
+import interfaces.ProductoDAO;
 
 import modelos.MySQLUsuarioDAO;
 import modelos.MySQLDashboardDAO;
+import modelos.MySQLProductoDAO;
 
 public class MySQLDAOFactory extends DAOFactory {
 
-    @Override
-    public UsuarioDAO getUsuarioDAO() {
+	@Override
+	public UsuarioDAO getUsuarioDAO() {
+		return new MySQLUsuarioDAO();
+	}
 
-        return new MySQLUsuarioDAO();
+	@Override
+	public DashboardDAO getDashboardDAO() {
+		return new MySQLDashboardDAO();
+	}
 
-    }
-
-    @Override
-    public DashboardDAO getDashboardDAO() {
-
-        return new MySQLDashboardDAO();
-
-    }
-
+	@Override
+	public ProductoDAO getProductoDAO() {
+		return new MySQLProductoDAO();
+	}
 }
