@@ -75,11 +75,16 @@ boolean administrador = "ADMINISTRADOR".equals(session.getAttribute("rol"));
 		<a href="#" class="menu-link modulo-pendiente"> <span
 			class="menu-icono">&#10010;</span> <span>Registrar pedido</span>
 
-		</a> <a href="#" class="menu-link modulo-pendiente"> <span
-			class="menu-icono">&#9776;</span> <span>Consultar pedidos</span>
+		</a> <a href="${pageContext.request.contextPath}/consultar-pedidos"
+			class="menu-link ${requestScope.moduloActivo eq 'consultar-pedidos' ? 'activo' : ''}">
 
-		</a> <a href="#" class="menu-link modulo-pendiente"> <span
-			class="menu-icono">&#9638;</span> <span>Stock de insumos</span>
+			<span class="menu-icono">&#9776;</span> <span>Consultar
+				pedidos</span>
+
+		</a> <a href="${pageContext.request.contextPath}/stock-insumos"
+			class="menu-link ${requestScope.moduloActivo eq 'stock-insumos' ? 'activo' : ''}">
+
+			<span class="menu-icono">&#9638;</span> <span>Stock de insumos</span>
 
 		</a>
 
@@ -89,11 +94,17 @@ boolean administrador = "ADMINISTRADOR".equals(session.getAttribute("rol"));
 
 		<div class="menu-seccion">REPORTES</div>
 
-		<a href="#" class="menu-link modulo-pendiente"> <span
-			class="menu-icono">&#9652;</span> <span>Ventas por periodo</span>
+		<a href="${pageContext.request.contextPath}/ventas-periodo"
+			class="menu-link ${requestScope.moduloActivo eq 'ventas-periodo' ? 'activo' : ''}">
 
-		</a> <a href="#" class="menu-link modulo-pendiente"> <span
-			class="menu-icono">&#9636;</span> <span>Productos vendidos</span>
+			<span class="menu-icono">&#9652;</span> <span>Ventas por
+				periodo</span>
+
+		</a> <a href="${pageContext.request.contextPath}/productos-vendidos"
+			class="menu-link ${requestScope.moduloActivo eq 'productos-vendidos' ? 'activo' : ''}">
+
+			<span class="menu-icono">&#9636;</span> <span>Productos
+				vendidos</span>
 
 		</a>
 

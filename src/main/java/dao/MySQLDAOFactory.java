@@ -5,6 +5,8 @@ import interfaces.DashboardDAO;
 import interfaces.ProductoDAO;
 import interfaces.ClienteDAO;
 import interfaces.InsumoDAO;
+import interfaces.ConsultaDAO;
+import modelos.MySQLConsultaDAO;
 import modelos.MySQLInsumoDAO;
 import modelos.MySQLUsuarioDAO;
 import modelos.MySQLDashboardDAO;
@@ -36,5 +38,10 @@ public class MySQLDAOFactory extends DAOFactory {
 	@Override
 	public InsumoDAO getInsumoDAO() {
 		return new MySQLInsumoDAO();
+	}
+
+	@Override
+	public ConsultaDAO getConsultaDAO() {
+		return new MySQLConsultaDAO();
 	}
 }
