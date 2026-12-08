@@ -1,0 +1,174 @@
+
+/* FULLDETALLE.PE - Identidad visual */
+
+:root {
+    --color-principal: #713d50;
+    --color-secundario: #a96e85;
+    --color-oscuro: #382b38;
+    --color-fondo: #f9f5f6;
+    --color-texto: #382b38;
+    --color-exito: #47836a;
+}
+
+/* Configuracion general */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+.login-container {
+    min-height: 100vh;
+}
+
+/* Panel de identidad corporativa */
+
+.login-brand {
+    background: linear-gradient(
+        145deg, #382b38, #713d50
+    );
+    color: white;
+    min-height: 100vh;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Logotipo corporativo adaptable */
+
+.logo-corporativo {
+    display: block;
+    width: 85%;
+    max-width: 420px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 15px;
+    margin: 0 auto 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+.brand-subtitle {
+    color: #efcbd8;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+/* Panel de inicio de sesion */
+
+.login-panel {
+    min-height: 100vh;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-title {
+    font-weight: 700;
+    color: var(--color-principal);
+}
+
+/* Campos del formulario */
+
+.form-control {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ded5d9;
+}
+
+.form-control:focus {
+    border-color: var(--color-secundario);
+    box-shadow: 0 0 0 3px rgba(113,61,80,.12);
+}
+
+/* Boton principal */
+
+.btn-principal {
+    background-color: var(--color-principal);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px;
+    font-weight: 600;
+    transition: background-color .2s ease;
+}
+
+.btn-principal:hover {
+    background-color: var(--color-oscuro);
+    color: white;
+}
+
+.btn-principal:disabled {
+    background-color: var(--color-principal);
+    color: white;
+    opacity: 0.65;
+}
+
+/* Pie de pagina */
+
+.login-footer {
+    margin-top: 35px;
+    font-size: 12px;
+    text-align: center;
+    color: #887580;
+}
+
+/* Adaptacion para tablets */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .login-brand {
+        padding: 30px;
+    }
+
+    .logo-corporativo {
+        width: 90%;
+        max-width: 340px;
+    }
+
+    .login-panel {
+        padding: 30px;
+    }
+}
+
+/* Adaptacion para celulares */
+
+@media (max-width: 767px) {
+
+    .login-brand {
+        min-height: 260px;
+        padding: 30px 20px;
+    }
+
+    .logo-corporativo {
+        width: 80%;
+        max-width: 260px;
+        margin-bottom: 15px;
+    }
+
+    .login-panel {
+        min-height: auto;
+        padding: 35px 25px;
+    }
+
+    .brand-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+}
