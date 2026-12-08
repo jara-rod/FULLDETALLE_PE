@@ -9,6 +9,7 @@
 <head>
 
     <meta charset="UTF-8">
+
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
@@ -32,18 +33,22 @@
 
             <section class="col-md-6 login-brand">
 
-				
-				<img src="${pageContext.request.contextPath}/assets/img/logo-fulldetalle.png"
-				     alt="Full Detalle.pe - Tienda de regalos"
-				     class="img-fluid logo-corporativo">
+                <img
+                    src="${pageContext.request.contextPath}/assets/img/logo-fulldetalle.png"
+                    alt="Full Detalle.pe - Tienda de regalos"
+                    class="img-fluid logo-corporativo">
 
                 <p class="brand-subtitle">
+
                     DETALLES QUE ENAMORAN
+
                 </p>
 
                 <p class="mt-4">
+
                     Sistema de gestión comercial,
                     pedidos e inventario.
+
                 </p>
 
             </section>
@@ -55,37 +60,64 @@
                 <div class="login-form">
 
                     <h2 class="login-title">
+
                         ¡Bienvenido!
+
                     </h2>
 
                     <p class="text-muted mb-4">
+
                         Ingresa a tu cuenta para continuar.
+
                     </p>
 
-                    <form>
+                    <form method="post"
+                          action="${pageContext.request.contextPath}/login">
+
+                        <!-- Mensaje de error -->
+
+                        <% if (request.getAttribute("error") != null) { %>
+
+                            <div class="alert alert-danger"
+                                 role="alert">
+
+                                ${requestScope.error}
+
+                            </div>
+
+                        <% } %>
+
+                        <!-- Correo electronico -->
 
                         <div class="mb-3">
 
                             <label for="usuario"
                                    class="form-label">
-                                Usuario
+
+                                Correo electrónico
+
                             </label>
 
-                            <input type="text"
+                            <input type="email"
                                    class="form-control"
                                    id="usuario"
                                    name="usuario"
-                                   placeholder="Ingrese su usuario"
+                                   placeholder="Ingrese su correo electrónico"
                                    autocomplete="username"
+                                   maxlength="120"
                                    required>
 
                         </div>
+
+                        <!-- Contraseña -->
 
                         <div class="mb-4">
 
                             <label for="clave"
                                    class="form-label">
+
                                 Contraseña
+
                             </label>
 
                             <div class="input-group">
@@ -96,23 +128,29 @@
                                        name="clave"
                                        placeholder="Ingrese su contraseña"
                                        autocomplete="current-password"
+                                       maxlength="256"
                                        required>
 
                                 <button type="button"
                                         class="btn btn-outline-secondary"
                                         id="mostrarClave"
                                         aria-pressed="false">
+
                                     Mostrar
+
                                 </button>
 
                             </div>
 
                         </div>
 
-                        <button type="button"
-                                class="btn btn-principal w-100"
-                                disabled>
+                        <!-- Boton de acceso -->
+
+                        <button type="submit"
+                                class="btn btn-principal w-100">
+
                             Iniciar sesión
+
                         </button>
 
                     </form>
