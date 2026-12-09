@@ -72,8 +72,11 @@ boolean administrador = "ADMINISTRADOR".equals(session.getAttribute("rol"));
 
 		<div class="menu-seccion">OPERACIONES</div>
 
-		<a href="#" class="menu-link modulo-pendiente"> <span
-			class="menu-icono">&#10010;</span> <span>Registrar pedido</span>
+		<a href="${pageContext.request.contextPath}/registrar-pedido"
+			class="menu-link ${requestScope.moduloActivo eq 'registrar-pedido' ? 'activo' : ''}">
+
+			<span class="menu-icono">&#10010;</span> <span>Registrar
+				pedido</span>
 
 		</a> <a href="${pageContext.request.contextPath}/consultar-pedidos"
 			class="menu-link ${requestScope.moduloActivo eq 'consultar-pedidos' ? 'activo' : ''}">
