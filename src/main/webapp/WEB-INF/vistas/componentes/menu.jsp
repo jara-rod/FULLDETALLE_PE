@@ -121,6 +121,21 @@ boolean administrador = "ADMINISTRADOR".equals(session.getAttribute("rol"));
 		}
 		%>
 
+		<div class="menu-seccion">ADMINISTRACIÓN</div>
+		<%
+		if (administrador) {
+		%>
+		<a href="${pageContext.request.contextPath}/usuarios"
+			class="menu-link ${requestScope.moduloActivo eq 'usuarios' ? 'activo' : ''}">
+			<span class="menu-icono">&#9823;</span><span>Usuarios</span>
+		</a>
+		<%
+		}
+		%>
+		<a href="${pageContext.request.contextPath}/cambiar-password"
+			class="menu-link ${requestScope.moduloActivo eq 'cambiar-password' ? 'activo' : ''}">
+			<span class="menu-icono">&#9881;</span><span>Mi contraseña</span>
+		</a>
 	</nav>
 
 	<!-- Cierre de sesion -->

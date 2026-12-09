@@ -8,6 +8,8 @@ import interfaces.InsumoDAO;
 import interfaces.ConsultaDAO;
 import interfaces.PedidoDAO;
 import interfaces.MovimientoInventarioDAO;
+import interfaces.AdminUsuarioDAO;
+import modelos.MySQLAdminUsuarioDAO;
 import modelos.MySQLMovimientoInventarioDAO;
 import modelos.MySQLPedidoDAO;
 import modelos.MySQLConsultaDAO;
@@ -57,5 +59,10 @@ public class MySQLDAOFactory extends DAOFactory {
 	@Override
 	public MovimientoInventarioDAO getMovimientoInventarioDAO() {
 		return new MySQLMovimientoInventarioDAO();
+	}
+
+	@Override
+	public AdminUsuarioDAO getAdminUsuarioDAO() {
+		return new MySQLAdminUsuarioDAO();
 	}
 }
